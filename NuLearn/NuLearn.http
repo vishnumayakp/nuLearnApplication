@@ -1,0 +1,6 @@
+@NuLearn_HostAddress = http://localhost:5128
+
+GET {{NuLearn_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
